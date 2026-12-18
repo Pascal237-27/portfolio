@@ -1,0 +1,11 @@
+Portfolio - Blaise Pascal Kamga Fogue
+
+Windows : double-clique sur LANCER.bat
+Ou dans un terminal ouvert dans CE dossier :
+  npm install
+  npm run dev
+Puis ouvre http://localhost:5173
+
+Textes et projets : src/data.js
+Photos : src/assets/
+Pour mettre en ligne : npm run build (dossier dist)
